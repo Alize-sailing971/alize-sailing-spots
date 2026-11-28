@@ -1,0 +1,119 @@
+[
+ {
+  "id": "ilet-caret",
+  "nom": "Îlet Caret",
+  "lat": 16.355629,
+  "lon": -61.627556,
+  "sargasses": {
+   "mode": "fixe",
+   "niveau": 0,
+   "note": "Grand Cul-de-Sac Marin : secteur protégé"
+  }
+ },
+ {
+  "id": "port-morne-rouge",
+  "nom": "Port de Morne-Rouge",
+  "lat": 16.325667,
+  "lon": -61.642722,
+  "sargasses": {
+   "mode": "fixe",
+   "niveau": 0,
+   "note": "Grand Cul-de-Sac Marin : secteur protégé"
+  }
+ },
+ {
+  "id": "phare-vieux-fort",
+  "nom": "Phare de Vieux-Fort",
+  "lat": 15.945833,
+  "lon": -61.707861,
+  "sargasses": {
+   "mode": "zone",
+   "zones": [
+    "Les Saintes"
+   ]
+  }
+ },
+ {
+  "id": "anse-sainte-anne",
+  "nom": "Anse de Sainte-Anne",
+  "lat": 16.221194,
+  "lon": -61.387222,
+  "sargasses": {
+   "mode": "zone",
+   "zones": [
+    "Sud Grande-Terre"
+   ]
+  }
+ },
+ {
+  "id": "grande-baie",
+  "nom": "Grande Baie",
+  "lat": 16.215361,
+  "lon": -61.511306,
+  "sargasses": {
+   "mode": "zone",
+   "zones": [
+    "Sud Grande-Terre"
+   ]
+  }
+ },
+ {
+  "id": "port-petit-canal",
+  "nom": "Port de Petit-Canal",
+  "lat": 16.378167,
+  "lon": -61.498444,
+  "sargasses": {
+   "mode": "fixe",
+   "niveau": 0,
+   "note": "Grand Cul-de-Sac Marin : secteur protégé"
+  }
+ },
+ {
+  "id": "baie-des-saintes",
+  "nom": "La Baie des Saintes",
+  "lat": 15.869694,
+  "lon": -61.587667,
+  "sargasses": {
+   "mode": "zone",
+   "zones": [
+    "Les Saintes"
+   ]
+  }
+ },
+ {
+  "id": "ilet-cochon",
+  "nom": "Îlet Cochon",
+  "lat": 16.213667,
+  "lon": -61.543778,
+  "sargasses": {
+   "mode": "zone",
+   "zones": [
+    "Sud Grande-Terre"
+   ]
+  }
+ },
+ {
+  "id": "les-salines",
+  "nom": "Les Salines",
+  "lat": 16.206,
+  "lon": -61.440444,
+  "sargasses": {
+   "mode": "zone",
+   "zones": [
+    "Sud Grande-Terre"
+   ]
+  }
+ },
+ {
+  "id": "le-piquet",
+  "nom": "Le Piquet",
+  "lat": 16.230306,
+  "lon": -61.574167,
+  "sargasses": {
+   "mode": "zone",
+   "zones": [
+    "Sud Grande-Terre"
+   ]
+  }
+ }
+]
