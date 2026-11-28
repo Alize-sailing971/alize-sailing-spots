@@ -1,0 +1,1 @@
+# alize-sailing-spots
